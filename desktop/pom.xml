@@ -49,7 +49,7 @@
         <dependency>
             <groupId>com.github.MohamedSalah-13</groupId>
             <artifactId>desktop-updater</artifactId>
-            <version>v0.4.0</version>
+            <version>v0.8.1</version>
         </dependency>
         <!-- Writes the icon files (github.com/MohamedSalah-13/app-icons). Only packaging/MakeIcon.java uses it: test scope
              keeps it out of the installer, and Maven still downloads the jar that script runs with. -->
